@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pengumuman Seleksi UJIAN SELEKSI MASUK PERGURUAN TINGGI</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Tampilan Awal: Form Pencarian -->
+      <div id="search-view" class="card">
+        <div class="header">
+          <h1>Pengumuman Hasil Seleksi UJIAN SELEKSI MASUK PERGURUAN TINGGI</h1>
+          <p>Masukkan Nomor Peserta Anda untuk melihat hasil.</p>
+        </div>
+        <form id="search-form">
+          <div class="form-group">
+            <input
+              type="text"
+              id="nomor-peserta"
+              placeholder="Contoh: 12345"
+              required
+            />
+          </div>
+          <button type="submit" class="btn">Cek Hasil</button>
+        </form>
+        <div id="error-message" class="error hidden">
+          Nomor peserta tidak ditemukan.
+        </div>
+      </div>
+
+      <!-- Tampilan 2: Hasil Seleksi -->
+      <div id="result-view" class="card hidden">
+        <div class="result-header">
+          <h2 id="status-title">SELAMAT!</h2>
+        </div>
+        <div class="result-content">
+          <p>
+            Anda dinyatakan
+            <strong id="status-text" class="status-lulus">LULUS</strong> seleksi
+            pada UJIAN SELEKSI MASUK PERGURUAN TINGGI
+          </p>
+
+          <div class="student-info">
+            <div class="info-row">
+              <span>Nama:</span>
+              <span id="student-name">Nama Peserta</span>
+            </div>
+            <div class="info-row">
+              <span>Nomor Peserta:</span>
+              <span id="student-id">12345</span>
+            </div>
+            <div class="info-row">
+              <span>Program Studi:</span>
+              <span id="student-major">Teknik Informatika</span>
+            </div>
+          </div>
+
+          <div class="message-box">
+            <p>
+              Silakan melakukan daftar ulang pada tanggal yang telah ditentukan.
+            </p>
+          </div>
+
+          <button id="back-btn" class="btn btn-outline">Kembali</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

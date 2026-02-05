@@ -1,0 +1,286 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  /* Background Batik Nuansa Biru (Sesuai Tema Awal) */
+  background-color: #f0f4f8;
+  background-image:
+    radial-gradient(
+      circle at 100% 150%,
+      #dbeafe 24%,
+      #bfdbfe 25%,
+      #bfdbfe 28%,
+      #dbeafe 29%,
+      #dbeafe 36%,
+      #bfdbfe 36%,
+      #bfdbfe 40%,
+      transparent 40%,
+      transparent
+    ),
+    radial-gradient(
+      circle at 0% 150%,
+      #dbeafe 24%,
+      #bfdbfe 25%,
+      #bfdbfe 28%,
+      #dbeafe 29%,
+      #dbeafe 36%,
+      #bfdbfe 36%,
+      #bfdbfe 40%,
+      transparent 40%,
+      transparent
+    ),
+    radial-gradient(
+      circle at 50% 100%,
+      #bfdbfe 10%,
+      #dbeafe 11%,
+      #dbeafe 23%,
+      #bfdbfe 24%,
+      #bfdbfe 30%,
+      #dbeafe 31%,
+      #dbeafe 43%,
+      #bfdbfe 44%,
+      #bfdbfe 50%,
+      #dbeafe 51%,
+      #dbeafe 63%,
+      #bfdbfe 64%,
+      #bfdbfe 71%,
+      transparent 71%,
+      transparent
+    ),
+    radial-gradient(
+      circle at 100% 50%,
+      #bfdbfe 5%,
+      #dbeafe 6%,
+      #dbeafe 15%,
+      #bfdbfe 16%,
+      #bfdbfe 20%,
+      #dbeafe 21%,
+      #dbeafe 30%,
+      #bfdbfe 31%,
+      #bfdbfe 35%,
+      #dbeafe 36%,
+      #dbeafe 45%,
+      #bfdbfe 46%,
+      #bfdbfe 49%,
+      transparent 50%,
+      transparent
+    ),
+    radial-gradient(
+      circle at 0% 50%,
+      #bfdbfe 5%,
+      #dbeafe 6%,
+      #dbeafe 15%,
+      #bfdbfe 16%,
+      #bfdbfe 20%,
+      #dbeafe 21%,
+      #dbeafe 30%,
+      #bfdbfe 31%,
+      #bfdbfe 35%,
+      #dbeafe 36%,
+      #dbeafe 45%,
+      #bfdbfe 46%,
+      #bfdbfe 49%,
+      transparent 50%,
+      transparent
+    );
+  background-size: 100px 50px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 450px;
+  perspective: 1000px;
+}
+
+.card {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 86, 179, 0.15); /* Shadow biru lembut */
+  text-align: center;
+  transition:
+    transform 0.6s,
+    opacity 0.6s;
+  animation: fadeIn 0.6s ease-out;
+  border: 1px solid #e1e8ed;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hidden {
+  display: none;
+}
+
+/* Header Styles */
+h1 {
+  color: #0056b3; /* Kembali ke Biru */
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+p {
+  color: #666;
+  margin-bottom: 2rem;
+  line-height: 1.5;
+  font-size: 0.95rem;
+}
+
+/* Form Styles */
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+input {
+  width: 100%;
+  padding: 12px 20px;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  text-align: center;
+  background-color: #f8f9fa;
+}
+
+input:focus {
+  border-color: #0056b3;
+  background-color: #fff;
+  box-shadow: 0 0 0 4px rgba(0, 86, 179, 0.1);
+  outline: none;
+}
+
+.btn {
+  background-color: #0056b3; /* Kembali ke Biru */
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+  transition:
+    background-color 0.3s,
+    transform 0.2s;
+  box-shadow: 0 4px 6px rgba(0, 86, 179, 0.2);
+}
+
+.btn:hover {
+  background-color: #004494;
+  transform: translateY(-2px);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid #0056b3;
+  color: #0056b3;
+  margin-top: 1.5rem;
+  box-shadow: none;
+}
+
+.btn-outline:hover {
+  background-color: #e3f2fd;
+  transform: translateY(-2px);
+}
+
+.error {
+  color: #dc3545;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  background: #fff5f5;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ffebeb;
+}
+
+/* Result View Styles */
+.result-header h2 {
+  color: #0056b3;
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.status-lulus {
+  color: #28a745;
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.status-gagal {
+  color: #dc3545;
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.student-info {
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 12px;
+  margin: 1.5rem 0;
+  text-align: left;
+  border: 1px solid #e9ecef;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.8rem;
+  border-bottom: 1px dashed #dee2e6;
+  padding-bottom: 0.8rem;
+  align-items: center;
+}
+
+.info-row:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.info-row span:first-child {
+  color: #6c757d;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.info-row span:last-child {
+  font-weight: 600;
+  color: #212529;
+  font-size: 1rem;
+  text-align: right;
+}
+
+.message-box {
+  font-size: 0.95rem;
+  color: #495057;
+  margin-bottom: 1.5rem;
+  line-height: 1.5;
+  background-color: #e3f2fd; /* Biru muda */
+  padding: 15px;
+  border-radius: 10px;
+  border-left: 4px solid #0056b3;
+}
